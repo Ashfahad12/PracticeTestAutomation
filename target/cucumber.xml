@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="0.256" tests="7" skipped="0" failures="0" errors="0" timestamp="2025-11-21T01:50:20.693018800Z">
+<testcase classname="Login functionality test for Practice Test Automation" name="Login should be unsuccessful with invalid credentials" time="0.037">
+<system-out><![CDATA[
+Given open the browser......................................................passed
+And go to application page..................................................passed
+When enter invalid username.................................................passed
+And enter invalid password..................................................passed
+And click submit button.....................................................passed
+Then login should fail and invalid username or password message should be displayed.passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality test for Practice Test Automation" name="Login should be unsuccessful with null username and valid password" time="0.042">
+<system-out><![CDATA[
+Given open the browser......................................................passed
+And go to application page..................................................passed
+When enter null username....................................................passed
+And enter valid password....................................................passed
+And click submit button.....................................................passed
+Then login should fail and invalid username or password message should be displayed.passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality test for Practice Test Automation" name="Login should be unsuccessful with valid username and null password" time="0.036">
+<system-out><![CDATA[
+Given open the browser......................................................passed
+And go to application page..................................................passed
+When enter valid username...................................................passed
+And enter null password.....................................................passed
+And click submit button.....................................................passed
+Then login should fail and invalid username or password message should be displayed.passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality test for Practice Test Automation" name="Login should be unsuccessful with null credentials" time="0.04">
+<system-out><![CDATA[
+Given open the browser......................................................passed
+And go to application page..................................................passed
+When enter null username....................................................passed
+And enter null password.....................................................passed
+And click submit button.....................................................passed
+Then login should fail and invalid username or password message should be displayed.passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality test for Practice Test Automation" name="Login should be unsuccessful with valid username and invalid password" time="0.031">
+<system-out><![CDATA[
+Given open the browser......................................................passed
+And go to application page..................................................passed
+When enter valid username...................................................passed
+And enter invalid password..................................................passed
+And click submit button.....................................................passed
+Then login should fail and invalid username or password message should be displayed.passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality test for Practice Test Automation" name="Login should be successful with valid credentials" time="0.046">
+<system-out><![CDATA[
+Given open the browser......................................................passed
+And go to application page..................................................passed
+When enter valid username...................................................passed
+And enter valid password....................................................passed
+And click submit button.....................................................passed
+Then login should pass and logout button should be visible..................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login functionality test for Practice Test Automation" name="Login should be unsuccessful with invalid username and valid password" time="0.038">
+<system-out><![CDATA[
+Given open the browser......................................................passed
+And go to application page..................................................passed
+When enter invalid username.................................................passed
+And enter valid password....................................................passed
+And click submit button.....................................................passed
+Then login should fail and invalid username or password message should be displayed.passed
+]]></system-out>
+</testcase>
+</testsuite>
